@@ -1,0 +1,160 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: #1f2937;
+  background: #f5f7fb;
+  font-family: Arial, "Microsoft YaHei", sans-serif;
+}
+
+.page {
+  height: 100vh;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  height: 56px;
+  padding: 0 20px;
+  color: #fff;
+  background: #1f2937;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.app-aside {
+  background: #fff;
+  border-right: 1px solid #e5e7eb;
+}
+
+.app-main {
+  padding: 16px;
+}
+
+.panel {
+  padding: 16px;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+}
+
+.page-title {
+  margin: 0 0 16px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.toolbar {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.muted {
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.chat-layout {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 16px;
+  height: calc(100vh - 88px);
+}
+
+.chat-sidebar,
+.chat-room {
+  min-height: 0;
+}
+
+.session-list {
+  height: calc(100% - 178px);
+  overflow: auto;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+}
+
+.session-item {
+  padding: 10px 12px;
+  cursor: pointer;
+  border-bottom: 1px solid #eef2f7;
+}
+
+.session-item.active {
+  background: #ecf5ff;
+  color: #2563eb;
+}
+
+.message-list {
+  height: calc(100% - 96px);
+  overflow: auto;
+  padding: 12px;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+}
+
+.message-row {
+  margin-bottom: 12px;
+}
+
+.message-card {
+  max-width: 76%;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.message-row.user {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.message-row.user .message-card {
+  color: #fff;
+  background: #2563eb;
+  border-color: #2563eb;
+}
+
+.message-row.assistant .message-card {
+  background: #ecf5ff;
+  border-color: #bfdbfe;
+}
+
+.message-row.tool .message-card {
+  background: #f3f4f6;
+  border-color: #d1d5db;
+}
+
+.message-role {
+  margin-bottom: 4px;
+  color: #6b7280;
+  font-size: 12px;
+}
+
+.message-row.user .message-role {
+  color: #dbeafe;
+}
+
+.message-content {
+  line-height: 1.6;
+}
+
+.chat-input {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.json-textarea textarea {
+  font-family: Consolas, monospace;
+}
+
+@media (max-width: 900px) {
+  .chat-layout {
+    grid-template-columns: 1fr;
+  }
+}
